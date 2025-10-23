@@ -1,6 +1,7 @@
 "use client";
 
 import ErrorMessage from "@/components/ErrorMessage/ErrorMessage";
+import EnvDebug from "@/components/EnvDebug/EnvDebug";
 import Modal from "@/components/Modal/Modal";
 import NoteForm from "@/components/NoteForm/NoteForm";
 import NoteList from "@/components/NoteList/NoteList";
@@ -42,6 +43,7 @@ export default function NotesClient() {
 
   return (
     <div className={css.app}>
+      <EnvDebug showInProduction={true} />
       <header className={css.toolbar}>
         <SearchBox onChange={updateSearchWord} />
         {isSuccess && totalPages > 1 && (

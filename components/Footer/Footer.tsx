@@ -6,11 +6,11 @@ export default function Footer() {
       <div className={css.content}>
         <p>© {new Date().getFullYear()} NoteHub. All rights reserved.</p>
         <div className={css.wrap}>
-          <p>Developer: Oleksandr Mykhailenko</p>
+          <p>Developer: Andrey Zinchenko</p>
           <p>
             Contact us:&nbsp;
-            <a href="mailto:saniamykhailenko@gmail.com">
-              saniamykhailenko@gmail.com
+            <a href="mailto:zin.andr2004@gmail.com">
+              zin.andr2004@gmail.com
             </a>
           </p>
         </div>
